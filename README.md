@@ -1,5 +1,8 @@
 # Graph-Conditioned Causal Data Augmentation (GCDA)
 
+Code, results and LaTeX source of the master's thesis *Probabilistic Dependency Modelling
+for Causal Discovery* (TU Darmstadt, 2026). `gcda` is the name of the software package.
+
 A synthetic data generator that learns pairwise/local dependencies from
 real data (via copulas) and reuses them as building blocks to sample data
 for a user-specified graph, so causal-discovery/structure-learning methods
